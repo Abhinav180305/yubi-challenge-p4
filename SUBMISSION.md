@@ -1,8 +1,9 @@
 # Problem 4: AI Voice Agent Safety & Invariant Verification
-Candidate Name: [Full Name]
-Institution & Roll Identifier: [College Name | Roll Number]
-GitHub Repository Link: [URL]
-Target Commit Hash: [SHA]
+
+- Candidate Name: ABHINAV JHA
+- Institution & Roll Identifier: VIT Bhopal | 23BAI10261
+- GitHub Repository Link: https://github.com/Abhinav180305/yubi-challenge-p4
+- Target Commit Hash: provided in the submission message (final commit containing this file)
 
 ## 1. Problem Definition
 Audit about 100,000 daily voice-agent calls for policy and safety breaches. Missing a breach is costlier than an extra human review.
