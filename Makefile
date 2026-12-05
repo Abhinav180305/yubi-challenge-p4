@@ -1,5 +1,5 @@
 run:
-	docker build -t voiceaudit .
+	docker build --network=host -t voiceaudit .
 	docker run --rm voiceaudit
 
 local:
